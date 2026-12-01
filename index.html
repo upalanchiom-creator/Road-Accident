@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoadLens | Road Accident Analytics</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="topbar">
+
+        <a class="brand" href="index.html">
+            <span class="brand-icon">RA</span>
+            <span>Road<span class="brand-accent">Lens</span></span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+            ☰
+        </button>
+
+        <nav class="nav" id="nav">
+            <a class="active" href="index.html">Home</a>
+            <a href="database.html">Database</a>
+            <a href="analysis.html">EDA Analysis</a>
+            <a href="team.html">Team</a>
+
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                ☾
+            </button>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero wrap">
+
+            <div class="hero-copy">
+
+                <span class="eyebrow">
+                    <span class="live-dot"></span>
+                    DATA-DRIVEN ROAD SAFETY
+                </span>
+
+                <h1>
+                    Understand accidents.
+                    <br>
+                    <span class="gradient-text">
+                        Build safer roads.
+                    </span>
+                </h1>
+
+                <p class="hero-lead">
+                    An exploratory data analysis of road accident
+                    records to uncover patterns in accident severity,
+                    location, weather conditions and time.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="analysis.html" class="btn btn-primary">
+                        Explore Analysis →
+                    </a>
+
+                    <a href="database.html" class="btn btn-ghost">
+                        View Database
+                    </a>
+
+                </div>
+
+                <div class="hero-note">
+                    <span class="avatar-stack">
+                        <i>R</i>
+                        <i>D</i>
+                        <i>A</i>
+                    </span>
+
+                    <span>
+                        One dataset · Multiple road safety insights
+                    </span>
+                </div>
+
+            </div>
+
+
+            <!-- ROAD VISUAL -->
+            <div class="hero-visual">
+
+                <div class="visual-glow"></div>
+
+                <div class="road-card">
+
+                    <div class="road-card-head">
+                        <span>ACCIDENT OVERVIEW</span>
+                        <span class="mini-pill">2025 DATA</span>
+                    </div>
+
+                    <div class="road-art">
+
+                        <div class="road-line"></div>
+                        <div class="road-line dashed"></div>
+
+                        <div class="pin pin-one">!</div>
+                        <div class="pin pin-two">!</div>
+                        <div class="pin pin-three">!</div>
+
+                        <div class="car car-one">▰</div>
+                        <div class="car car-two">▰</div>
+
+                    </div>
+
+                    <div class="road-card-foot">
+
+                        <div>
+                            <strong>1,000</strong>
+                            <small>Records analysed</small>
+                        </div>
+
+                        <div>
+                            <strong>10</strong>
+                            <small>Locations</small>
+                        </div>
+
+                        <div>
+                            <strong>4</strong>
+                            <small>Weather types</small>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="float-tag tag-top">
+                    ↗ Data insights
+                </div>
+
+                <div class="float-tag tag-bottom">
+                    ● Exploratory analysis
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- STATISTICS SECTION -->
+        <section class="stats wrap">
+
+            <article class="stat-card">
+                <span class="stat-icon blue">▤</span>
+                <div>
+                    <strong class="counter" data-target="1000">0</strong>
+                    <span>Total accident records</span>
+                </div>
+            </article>
+
+            <article class="stat-card">
+                <span class="stat-icon purple">⌖</span>
+                <div>
+                    <strong class="counter" data-target="10">0</strong>
+                    <span>Recorded locations</span>
+                </div>
+            </article>
+
+            <article class="stat-card">
+                <span class="stat-icon orange">☁</span>
+                <div>
+                    <strong class="counter" data-target="4">0</strong>
+                    <span>Weather conditions</span>
+                </div>
+            </article>
+
+            <article class="stat-card">
+                <span class="stat-icon green">◷</span>
+                <div>
+                    <strong class="counter" data-target="3">0</strong>
+                    <span>Severity categories</span>
+                </div>
+            </article>
+
+        </section>
+
+
+        <!-- PROJECT INTRODUCTION -->
+        <section class="section wrap">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">THE PROJECT</span>
+                    <h2>Turning accident records into insight</h2>
+                </div>
+
+                <p>
+                    Explore the project from its database structure
+                    to the patterns revealed through data analysis.
+                </p>
+
+            </div>
+
+
+            <div class="feature-grid">
+
+                <a href="database.html" class="feature-card">
+
+                    <span class="feature-number">01 / DATABASE</span>
+
+                    <span class="feature-symbol">▦</span>
+
+                    <h3>Database Design</h3>
+
+                    <p>
+                        Explore the relational model, table structure,
+                        primary keys, foreign keys and SQL queries.
+                    </p>
+
+                    <span class="feature-link">
+                        Explore Database →
+                    </span>
+
+                </a>
+
+
+                <a href="analysis.html" class="feature-card featured">
+
+                    <span class="feature-number">02 / ANALYSIS</span>
+
+                    <span class="feature-symbol">⌁</span>
+
+                    <h3>Exploratory Analysis</h3>
+
+                    <p>
+                        Discover accident patterns using charts,
+                        comparisons, statistics and interactive records.
+                    </p>
+
+                    <span class="feature-link">
+                        Explore Insights →
+                    </span>
+
+                </a>
+
+
+                <a href="team.html" class="feature-card">
+
+                    <span class="feature-number">03 / TEAM</span>
+
+                    <span class="feature-symbol">♧</span>
+
+                    <h3>Our Team</h3>
+
+                    <p>
+                        Meet the students working together
+                        on this integrated project.
+                    </p>
+
+                    <span class="feature-link">
+                        Meet the Team →
+                    </span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROBLEM STATEMENT -->
+        <section class="statement wrap">
+
+            <div>
+
+                <span class="eyebrow">
+                    OUR PROBLEM STATEMENT
+                </span>
+
+                <h2>
+                    What can accident data tell us about road safety?
+                </h2>
+
+                <p>
+                    Road accidents occur under different weather
+                    conditions, locations and times. This project
+                    explores recorded accident data to identify
+                    descriptive patterns that can support awareness
+                    and further road safety investigation.
+                </p>
+
+            </div>
+
+            <div class="statement-mark">“</div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="wrap footer-inner">
+
+            <span>
+                © 2026 RoadLens · Road Accident Analysis
+            </span>
+
+            <span>
+                Built with HTML · CSS · JavaScript
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
